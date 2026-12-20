@@ -1,55 +1,40 @@
-# Student Management System – Backend
+# Student Management System
 
-## Project Description
-The Student Management System is a backend application developed using Java and Spring Boot. It provides REST APIs to manage student information and perform CRUD operations.
+## Project Overview
+The Student Management System is a backend application developed using Java and Spring Boot to manage student records efficiently.
 
 ## Technologies Used
 - Java
 - Spring Boot
-- Spring Data JPA
-- Hibernate
+- Spring Data JPA (if used)
 - MySQL
+- REST API
 - Maven
 
 ## Features
-- Add new student details
-- Retrieve all student records
-- Search students by ID
+- Add a new student
+- Search student details by ID
 - Update student information
 - Delete student records
-- Store and manage student data using MySQL
-- Handle exceptions and API errors
 
-## Project Structure
+## API Endpoints
 
-```text
-src/
- └── main/
-     ├── java/
-     │   └── controller/
-     │   └── service/
-     │   ├── repository/
-     │   └── model/
-     └── resources/
-         └── application.properties
-```
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/student` | Add a student |
+| GET | `/student/search/{id}` | Search student |
+| PUT | `/student/update/{id}` | Update student |
+| DELETE | `/student/delete/{id}` | Delete student |
 
-## Database Configuration
+## Database
+MySQL is used to store and manage student information.
 
-Configure your MySQL database using environment variables:
-
-- DB_USERNAME
-- DB_PASSWORD
-
-Do not store actual database credentials in the source code.
-
-## How to Run the Project
-
-1. Clone the repository.
-2. Open the project in IntelliJ IDEA.
+## How to Run
+1. Clone this repository.
+2. Open the project in IntelliJ IDEA or Eclipse.
 3. Configure your MySQL database.
-4. Set the required environment variables.
+4. Update database credentials in `application.properties`.
 5. Run the Spring Boot application.
 
 ## Author
-Subadharshana R.
+Subadharshana R
